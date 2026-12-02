@@ -1,6 +1,6 @@
 # Agent Instructions
 
-This repository is the Coveo Design Playbook — an interactive site of design plays (workshops, methods, studies) for how the design team works. It deploys to S3 + CloudFront (infra in `coveo-platform/design-playbook-infra`) on merge to `main`.
+This repository is the Coveo Design Playbook — an interactive site of design plays (workshops, methods, studies) for how the design team works. It deploys to S3 + CloudFront (infra in `coveo-platform/jsadmin-infra`, `terraform/design-playbook`, `uip` account) on merge to `main`.
 
 ## Repository Intent
 

@@ -66,7 +66,7 @@ Play-only PRs need a rendering check (`pnpm dev`), `pnpm type-check`, and `pnpm 
 
 ## Deploy
 
-CI (`ci.yml`) builds and checks every PR; CD (`cd.yml`) deploys main to S3 + CloudFront (infra: `coveo-platform/design-playbook-infra`); `preview.yml` deploys same-repo PRs to `preview/<branch>/` and comments the link. The Vite base path is driven by `BASE_PATH`, so the same build targets the main deploy (`/`) and per-PR preview links (`/preview/<branch>/`).
+CI (`ci.yml`) builds and checks every PR; CD (`cd.yml`) deploys main to S3 + CloudFront (infra: `terraform/design-playbook` in `coveo-platform/jsadmin-infra`, `uip` account); `preview.yml` deploys same-repo PRs to `preview/<branch>/` and comments the link. The Vite base path is driven by `BASE_PATH`, so the same build targets the main deploy (`/`) and per-PR preview links (`/preview/<branch>/`).
 
 ## Source material
 

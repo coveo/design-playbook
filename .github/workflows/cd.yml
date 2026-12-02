@@ -1,7 +1,7 @@
 name: CD
 
 # Builds and deploys the site to S3 + CloudFront when main changes.
-# Infra: coveo-platform/design-playbook-infra (OIDC role, ci environment).
+# Infra: coveo-platform/jsadmin-infra, terraform/design-playbook (uip account; OIDC role, ci environment).
 on:
   push:
     branches: [main]
